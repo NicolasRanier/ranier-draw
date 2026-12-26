@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./style.css">
+
+    <title>RanierDraw | Sistema de Sorteios</title>
+
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Identidade do projeto -->
+        <header class="header">
+            <h1>Ranier<span>Draw</span></h1>
+            <p>SISTEMA DE SORTEIOS</p>
+        </header>
+
+        <!-- Apresentação -->
+        <section class="intro">
+            <h2>A sorte está lançada.</h2>
+            <p>Defina o intervalo e descubra o número vencedor.</p>
+        </section>
+
+        <!-- Configuração do sorteio -->
+        <section class="configuration">
+
+            <div class="input-group">
+                <label for="numero-minimo">Número mínimo</label>
+                <input type="number" id="numero-minimo" placeholder="1">
+            </div>
+
+            <div class="input-group">
+                <label for="numero-maximo">Número máximo</label>
+                <input type="number" id="numero-maximo" placeholder="100">
+            </div>
+
+        </section>
+
+        <!-- Mensagem de erro -->
+        <p id="mensagem-erro" role="alert"></p>
+
+        <!-- Resultado do sorteio -->
+        <section class="result" aria-live="polite">
+
+            <p>NÚMERO SORTEADO</p>
+
+            <h2 id="numero-sorteado">--</h2>
+
+            <span id="mensagem-resultado">
+                Aguardando sorteio
+            </span>
+
+        </section>
+
+        <!-- Botão principal -->
+        <button id="btn-sortear" type="button">
+            Sortear agora
+        </button>
+
+        <!-- Estatísticas -->
+        <section class="statistics">
+
+            <div class="stat-card">
+                <p>Números disponíveis</p>
+                <strong id="numeros-disponiveis">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <p>Sorteios realizados</p>
+                <strong id="total-sorteios">0</strong>
+            </div>
+
+        </section>
+
+        <!-- Reiniciar sistema -->
+        <button id="btn-reiniciar" type="button">
+            Reiniciar sorteio
+        </button>
+
+        <!-- Créditos -->
+        <footer>
+            <p>Desenvolvido por Nicolas Ranier</p>
+        </footer>
+
+    </main>
+
+</body>
+
+</html>

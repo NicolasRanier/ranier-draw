@@ -1,0 +1,320 @@
+
+/* Importação da fonte */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap');
+
+/* Reset global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Barlow', sans-serif;
+}
+
+/* Fundo da página */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background: radial-gradient(
+        ellipse at top,
+        #211a38,
+        #0b0d14 65%
+    );
+    color: #ffffff;
+}
+
+/* Container principal */
+.container {
+    width: 100%;
+    max-width: 460px;
+    padding: 32px;
+    background: #11141e;
+    border: 1px solid #292c3a;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* Identidade visual */
+.header {
+    padding-bottom: 22px;
+    border-bottom: 1px solid #292c3a;
+}
+
+.header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.header h1 span {
+    color: #a78bfa;
+}
+
+.header p {
+    margin-top: 6px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #8d92a5;
+}
+
+/* Apresentação */
+.intro {
+    margin: 24px 0;
+}
+
+.intro h2 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.intro p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #969bad;
+}
+
+/* Configuração do sorteio */
+.configuration {
+    display: flex;
+    gap: 14px;
+}
+
+.input-group {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #c6c9d4;
+}
+
+/* Campos de entrada */
+.input-group input {
+    width: 100%;
+    height: 52px;
+    padding: 0 14px;
+    background: #1b1e2b;
+    border: 1px solid #343747;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 18px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.input-group input::placeholder {
+    color: #656b80;
+}
+
+.input-group input:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.12);
+}
+
+/* Mensagem de erro */
+#mensagem-erro {
+    color: #f87171;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#mensagem-erro:not(:empty) {
+    margin-top: 12px;
+}
+
+/* Área do resultado */
+.result {
+    min-height: 190px;
+    margin: 24px 0 18px;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at center,
+        #28203e,
+        #1b1e2b
+    );
+    border: 1px solid #38304d;
+    border-radius: 16px;
+}
+
+.result p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #a6a3b7;
+}
+
+/* Número vencedor */
+#numero-sorteado {
+    margin: 8px 0;
+    font-size: clamp(36px, 12vw, 72px);
+    font-weight: 800;
+    line-height: 1.1;
+    color: #a78bfa;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+    text-shadow: 0 0 25px rgba(167, 139, 250, 0.3);
+}
+
+#mensagem-resultado {
+    font-size: 14px;
+    color: #969bad;
+}
+
+/* Configuração geral dos botões */
+button {
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:focus-visible {
+    outline: 2px solid #c4b5fd;
+    outline-offset: 4px;
+}
+
+/* Botão sortear */
+#btn-sortear {
+    background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 6px 20px rgba(109, 40, 217, 0.25);
+}
+
+#btn-sortear:hover {
+    filter: brightness(1.15);
+}
+
+/* Estatísticas */
+.statistics {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.stat-card {
+    flex: 1;
+    min-width: 0;
+    padding: 16px 10px;
+    background: #171a25;
+    border: 1px solid #292c3a;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stat-card p {
+    font-size: 12px;
+    color: #969bad;
+    margin-bottom: 6px;
+}
+
+.stat-card strong {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+    overflow-wrap: anywhere;
+}
+
+/* Botão reiniciar */
+#btn-reiniciar {
+    background: transparent;
+    border: 1px solid #343747;
+    color: #b4b8c8;
+}
+
+#btn-reiniciar:hover {
+    background: #1b1e2b;
+    border-color: #a78bfa;
+    color: #ffffff;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #292c3a;
+    text-align: center;
+}
+
+footer p {
+    font-size: 12px;
+    color: #787e92;
+}
+
+/* Animação para o sorteio */
+.sorteando {
+    animation: pulsar 0.2s infinite alternate;
+}
+
+@keyframes pulsar {
+    from {
+        transform: scale(0.95);
+        opacity: 0.5;
+    }
+
+    to {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+
+    body {
+        padding: 16px;
+    }
+
+    .container {
+        padding: 24px 20px;
+        border-radius: 18px;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .intro h2 {
+        font-size: 23px;
+    }
+
+    .configuration {
+        gap: 10px;
+    }
+
+    .result {
+        min-height: 170px;
+    }
+
+    .stat-card p {
+        font-size: 11px;
+    }
+}
+
+/* Respeita a preferência por movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
